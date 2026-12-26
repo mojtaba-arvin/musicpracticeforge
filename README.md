@@ -1,18 +1,41 @@
-# GitHub Repository Bootstrap
+# MusicPracticeForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Adaptive music-practice companion that listens to a learner's playing, identifies rhythm, tempo, tuning, and timing issues, and adjusts focused practice between teacher-led sessions.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+MusicPracticeForge is a provisional product label for an independent music-learning candidate. The concept addresses the gap between lessons: learners may practice alone without knowing whether a passage is correct, what caused an error, or what to practice next. The proposed companion listens to actual learner performance, provides focused feedback on supported musical dimensions, and adapts subsequent exercises to observed difficulties.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+**Status: DEFER.** The current product plan did not authorize standalone repository creation or product implementation. This GitHub repository now exists, but its existence does not constitute a reviewed CREATE decision or authorize implementation, public launch, or commercial use. No accountable owner, teacher/school partner, learner cohort, first instrument, first style, pilot, budget, or acceptance threshold is established.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+The initial discovery hypothesis is deliberately narrow: one instrument, one learner level, and one skill family, with a music-teacher partner and learner-authorized recordings. No public dataset currently validates adaptive pedagogy or learning improvement for Iranian instruments. MusicPracticeForge remains a provisional working label; naming research recommends a more distinctive consumer brand.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Audio analysis and learning-evidence requirements](docs/product/audio-and-learning-evidence.md)
+- [Data readiness, rights, and privacy](docs/product/data-readiness.md)
+- [Research and reusable references](docs/product/research-landscape.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Product documentation index](docs/product/README.md)
+- [Project positioning and GitHub metadata](docs/project-positioning.md)
+
+## Product and evidence boundaries
+
+The concept supports practice between teacher-led sessions; it does not replace teachers or certify proficiency. The source-stated capabilities are listening to learner performance, analyzing rhythm/tempo/tuning/timing, communicating progress, and adapting subsequent exercises. Fingering is a problem example, not an established initial capability. Automatic fingering/posture assessment, broad Iranian-instrument coverage, automatic mastery certification, and measured learning gains are not established.
+
+The conditional data path requires learner-authorized recordings, commissioned/licensed reference exercises, teacher-adjudicated labels, repeated practice outcomes, and explicit privacy/copyright controls. Raw audio and model-training use are not retained/authorized by default.
+
+## Repository guidance
+
+This repository retains local engineering, security, and agent-recovery guidance. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+The inherited repository-template and agent-recovery documents describe repository maintenance workflows only. They are not MusicPracticeForge product architecture and do not authorize a product implementation.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions, not MusicPracticeForge product functionality.
 
 ## Why this exists
 
@@ -47,18 +70,19 @@ This makes recovery independent of an individual agent's memory. A replacement a
 
 ## Product scope
 
-See [project positioning and repository metadata](docs/project-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
+The documented concept is an adaptive music-practice companion for feedback between teacher-led sessions.
 
-The product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
+- Listen to the learner's actual playing through an authorized practice capture.
+- Analyze supported musical dimensions such as rhythm, tempo, tuning, and timing.
+- Explain which supported aspects have improved and which need attention.
+- Prepare or recommend a subsequent focused exercise based on observed errors.
+- Preserve the learner's selected instrument, skill/level, exercise version, tuning reference, and practice-session history where authorized.
+- Keep teacher review and teacher-led learning in the loop.
 
-- Each destination repository remains independent and does not need this repository or the Gateway at runtime.
-- Shared updates are limited to explicitly `bootstrap-managed` paths.
-- Project-owned and owner-managed files/settings are preserved.
-- Shared changes are pinned, reviewed in a destination pull request, and validated by that destination's own CI.
-- Agent recovery requires no external database, hosted state server, fleet dashboard, or external queue. GitHub Issues and Actions provide the repository-local state and serialized writer path.
-- A configured Gateway may optionally handle privileged cross-repository operations; it is not the writer or storage layer for the Pending Work snapshot.
+The local musical opportunity includes Iranian instruments and styles such as setar, santur, tombak, and Iranian singing. These are candidate areas, not evidence that the product currently supports them. The first instrument and musical style are not selected.
 
-See [the accepted template maintenance architecture](docs/architecture/template-maintenance.md), [existing-repository adoption architecture](docs/architecture/bootstrap-adoption-architecture.md), [adoption program #149](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/149), and [template maintenance issue #19](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/19).
+No automatic fingering, posture, tone-quality, expressive-performance, or technique assessment is established. Fingering appears as an example of a learner difficulty, not as a clearly specified product capability. The product does not replace music teachers or certify mastery.
+
 
 ## Create a new repository
 
